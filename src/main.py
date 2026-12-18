@@ -52,7 +52,7 @@ if a is b:
 elif a is not b:
     print("a and b are not the same object")
 
-s="Hello World"
+s=" Hello World"
 #membership operators
 if "Hello" in s:
     print("Hello is present in s")
@@ -61,5 +61,7 @@ if "World" not in s:
 
 #string Operations
 print("Length of s is: ",len(s))
-print("Uppercase: "+name.upper()+" Lowercase: "+name.lower()+" Capitalized: "+name.capitalize()+" Title: "+name.title()+" Swapcase: "+name.swapcase())
-print("Count of 'o' in name is: ",name.count('o'))
+print("Uppercase: "+s.upper()+" Lowercase: "+s.lower()+" Capitalized: "+s.capitalize()+" Title: "+s.title()+" Swapcase: "+s.swapcase())
+print("Count of 'o' in s is: ",s.count('o'))
+print("Index of 'o' in s is: ",s.index('o'))
+print(s.strip().title())
