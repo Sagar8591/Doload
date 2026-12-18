@@ -65,3 +65,36 @@ print("Uppercase: "+s.upper()+" Lowercase: "+s.lower()+" Capitalized: "+s.capita
 print("Count of 'o' in s is: ",s.count('o'))
 print("Index of 'o' in s is: ",s.index('o'))
 print(s.strip().title())
+
+
+
+str1="Hello Welcome to Python Programming"
+print(str1[6:25]) #slicing
+print(str1[10:]) #slicing
+print(str1[:10]) #slicing
+print(str1[-11]) #slicing
+
+print(str1.split()) 
+list=["welcome","to","\nPython","Programming"]
+print(" ".join(n.capitalize() for n in list) )#joining
+str2=str1 #replacing
+print(str2.replace("Python","Java"))
+print(str2.find("Python")) 
+print(f"i am {name} and i am {i} years old") #f-string
+
+# Immutability
+word = "Hello"
+# word[0] = "J"                    # TypeError: 'str' object does not support item assignment
+word = "J" + word[1:]              # make a new string instead
+print(word)                        # Jello
+str3 = str1.replace("Python", "Java")
+print(str1)                        # original is unchanged
+print(str3)
+
+# Escape characters
+print("Line1\nLine2")              # \n new line
+print("Name:\tSagar")              # \t tab
+print("She said \"Hi\"")           # \" double quote
+print('It\'s fine')                # \' single quote
+print("C:\\Users\\thora")          # \\ backslash
+print(r"C:\new\test")  
