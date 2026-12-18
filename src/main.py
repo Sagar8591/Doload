@@ -7,8 +7,7 @@ print(type(k))
 print("I love you ❤️\n" * 10) #dynamic string
 x=str(i) #type casting
 print(x+" "+str(type(x))) #dynamic type casting
-a=100
-b=100
+a = b = 1000
 
 c=a+b #addition
 print("Addition of a and b is: ",c)
@@ -98,3 +97,20 @@ print("She said \"Hi\"")           # \" double quote
 print('It\'s fine')                # \' single quote
 print("C:\\Users\\thora")          # \\ backslash
 print(r"C:\new\test")  
+
+ax=input("Enter a number :")
+ay=input("Enter a second number :")
+command=input("Enter a command :")
+
+if(ax.isdigit() and ay.isdigit() and command in ["add","sub","mul","div"]):   
+    if command=="add":
+        print(int(ax)+int(ay))
+    elif command=="sub":
+        print(int(ax)-int(ay))
+    elif command=="mul":
+        print(int(ax)*int(ay))
+    elif command=="div":
+        print(int(ax)/int(ay))
+else:
+    print("Invalid input. Please enter valid numbers and command.")
+
